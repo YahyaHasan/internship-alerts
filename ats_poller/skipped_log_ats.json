@@ -1,11 +1,5 @@
 [
   {
-    "company": "Dryft",
-    "title": "Founders Associate Intern",
-    "source": "Ashby:Dryft",
-    "timestamp": "2026-10-06T00:20:19.617512+00:00"
-  },
-  {
     "company": "Mastercard Campus",
     "title": "Security Engineering & Enablement Intern, Summer 2027 \u2013 St. Louis, MO, US",
     "source": "Workday:Mastercard Campus",
@@ -2998,5 +2992,11 @@
     "title": "Intern - Product Development AI",
     "source": "Workday:Micron",
     "timestamp": "2026-11-30T04:35:12.354159+00:00"
+  },
+  {
+    "company": "Lucid Motors",
+    "title": "Integrated Content & Communications Intern",
+    "source": "Greenhouse:Lucid Motors",
+    "timestamp": "2026-11-30T08:20:18.478687+00:00"
   }
 ]
