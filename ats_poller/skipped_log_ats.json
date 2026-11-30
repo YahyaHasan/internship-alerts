@@ -1,11 +1,5 @@
 [
   {
-    "company": "Mastercard Campus",
-    "title": "Technology Risk Management Intern, Summer 2027 \u2013 St. Louis, MO, US",
-    "source": "Workday:Mastercard Campus",
-    "timestamp": "2026-10-06T00:15:19.735178+00:00"
-  },
-  {
     "company": "Dryft",
     "title": "Founders Associate Intern",
     "source": "Ashby:Dryft",
@@ -2998,5 +2992,11 @@
     "title": "Design Verification - Intern",
     "source": "Workday:Marvell",
     "timestamp": "2026-11-27T10:25:15.205564+00:00"
+  },
+  {
+    "company": "Micron",
+    "title": "Intern - Product Development AI",
+    "source": "Workday:Micron",
+    "timestamp": "2026-11-30T04:35:12.354159+00:00"
   }
 ]
