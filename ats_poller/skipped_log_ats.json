@@ -1,11 +1,5 @@
 [
   {
-    "company": "Travelers",
-    "title": "Bond & Specialty Insurance Underwriting Professional Development Program (BSI UPDP) Internship",
-    "source": "Workday:Travelers",
-    "timestamp": "2026-10-06T13:25:15.371472+00:00"
-  },
-  {
     "company": "Fidelity",
     "title": "Intern, Investor Center - Houston, TX (Highland Village)",
     "source": "Workday:Fidelity",
@@ -2998,5 +2992,11 @@
     "title": "Digital Asset Management Intern",
     "source": "Greenhouse:Four Hands",
     "timestamp": "2026-11-30T22:20:15.874950+00:00"
+  },
+  {
+    "company": "Adobe",
+    "title": "2027 Intern \u2013 Experience Design",
+    "source": "Workday:Adobe",
+    "timestamp": "2026-12-01T02:40:16.534896+00:00"
   }
 ]
