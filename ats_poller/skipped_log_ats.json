@@ -1,17 +1,5 @@
 [
   {
-    "company": "Duke Energy",
-    "title": "Local IT Support Internship (Huntersville, NC) - Summer 2027",
-    "source": "Workday:Duke Energy",
-    "timestamp": "2026-10-06T19:15:18.627930+00:00"
-  },
-  {
-    "company": "Stryker",
-    "title": "Summer 2027 Internship - Project Management - California",
-    "source": "Workday:Stryker",
-    "timestamp": "2026-10-06T19:20:20.681733+00:00"
-  },
-  {
     "company": "Nvidia",
     "title": "PCIe Design Verification Intern - Spring 2027",
     "source": "Workday:Nvidia",
@@ -2998,5 +2986,17 @@
     "title": "RF Design Intern",
     "source": "Greenhouse:Rocket Lab",
     "timestamp": "2026-12-01T22:35:13.540590+00:00"
+  },
+  {
+    "company": "Adobe",
+    "title": "2027 Intern - PR & Communications Intern",
+    "source": "Workday:Adobe",
+    "timestamp": "2026-12-01T23:35:16.293521+00:00"
+  },
+  {
+    "company": "Adobe",
+    "title": "2027 Intern - Product Manager, Adobe.com (AI Acquisition Growth)",
+    "source": "Workday:Adobe",
+    "timestamp": "2026-12-01T23:35:16.293521+00:00"
   }
 ]
