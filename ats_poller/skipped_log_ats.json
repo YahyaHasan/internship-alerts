@@ -1,17 +1,5 @@
 [
   {
-    "company": "Cadence",
-    "title": "CST Application Engineer Intern - Silicon",
-    "source": "Workday:Cadence",
-    "timestamp": "2026-10-06T18:00:25.836354+00:00"
-  },
-  {
-    "company": "KLA",
-    "title": "PLM BI & Analytics Intern",
-    "source": "Workday:KLA",
-    "timestamp": "2026-10-06T18:15:18.525293+00:00"
-  },
-  {
     "company": "KLA",
     "title": "Digital Twin Eng Apps Intern",
     "source": "Workday:KLA",
@@ -2998,5 +2986,17 @@
     "title": "Business Systems Engineer Intern (Summer 2027)",
     "source": "Greenhouse:Formlabs",
     "timestamp": "2026-12-01T21:00:26.227382+00:00"
+  },
+  {
+    "company": "Boeing",
+    "title": "Engineering Intern",
+    "source": "Workday:Boeing",
+    "timestamp": "2026-12-01T21:15:17.321151+00:00"
+  },
+  {
+    "company": "Cadence",
+    "title": "QTM Intern",
+    "source": "Workday:Cadence",
+    "timestamp": "2026-12-01T21:15:17.321151+00:00"
   }
 ]
