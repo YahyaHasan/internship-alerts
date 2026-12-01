@@ -1,11 +1,5 @@
 [
   {
-    "company": "Fidelity",
-    "title": "Intern, Investor Center - Houston, TX (Highland Village)",
-    "source": "Workday:Fidelity",
-    "timestamp": "2026-10-06T13:35:20.722446+00:00"
-  },
-  {
     "company": "Motorola Solutions",
     "title": "Junior Presales Business Manager (Ecosystem) - Internship 2027",
     "source": "Workday:Motorola Solutions",
@@ -2998,5 +2992,11 @@
     "title": "2027 Intern \u2013 Experience Design",
     "source": "Workday:Adobe",
     "timestamp": "2026-12-01T02:40:16.534896+00:00"
+  },
+  {
+    "company": "General Motors",
+    "title": "2027 Summer Intern - Cybersecurity Education & Awareness Program Intern",
+    "source": "Workday:General Motors",
+    "timestamp": "2026-12-01T05:10:15.313597+00:00"
   }
 ]
