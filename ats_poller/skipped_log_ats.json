@@ -1,11 +1,5 @@
 [
   {
-    "company": "HPE",
-    "title": "PCB Layout Automation Intern",
-    "source": "Workday:HPE",
-    "timestamp": "2026-10-07T02:05:21.520255+00:00"
-  },
-  {
     "company": "Travelers",
     "title": "Business Insurance Underwriting Professional Development Program (BI UPDP) Internship",
     "source": "Workday:Travelers",
@@ -2998,5 +2992,11 @@
     "title": "Intern - ID1 ATE PH PROCESS",
     "source": "Workday:Micron",
     "timestamp": "2026-12-02T08:40:18.106565+00:00"
+  },
+  {
+    "company": "Red Bull",
+    "title": "2027 Internship, Spring - Data Analytics & CRM",
+    "source": "SmartRecruiters:Red Bull",
+    "timestamp": "2026-12-02T15:50:17.185363+00:00"
   }
 ]
