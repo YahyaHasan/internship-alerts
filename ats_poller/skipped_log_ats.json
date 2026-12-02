@@ -1,11 +1,5 @@
 [
   {
-    "company": "Intel",
-    "title": "AI Solution Architect - Undergraduate Intern",
-    "source": "Workday:Intel",
-    "timestamp": "2026-10-07T14:00:27.099833+00:00"
-  },
-  {
     "company": "Mastercard Campus",
     "title": "Security Infrastructure Engineering & Architecture Intern, Summer 2027 \u2013 Arlington, VA, US",
     "source": "Workday:Mastercard Campus",
@@ -2998,5 +2992,11 @@
     "title": "Print Production Intern (Summer 2027)",
     "source": "Greenhouse:Formlabs",
     "timestamp": "2026-12-02T16:40:22.452430+00:00"
+  },
+  {
+    "company": "Red Hat",
+    "title": "Cloud Services Intern",
+    "source": "Workday:Red Hat",
+    "timestamp": "2026-12-02T18:15:16.336907+00:00"
   }
 ]
