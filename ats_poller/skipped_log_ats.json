@@ -1,17 +1,5 @@
 [
   {
-    "company": "Illinois Tool Works",
-    "title": "Designer/Drafter Intern",
-    "source": "Workday:Illinois Tool Works",
-    "timestamp": "2026-10-07T00:10:16.050323+00:00"
-  },
-  {
-    "company": "HPE",
-    "title": "Optical Engineering Intern",
-    "source": "Workday:HPE",
-    "timestamp": "2026-10-07T01:35:15.453002+00:00"
-  },
-  {
     "company": "HPE",
     "title": "PCB Layout Automation Intern",
     "source": "Workday:HPE",
@@ -2998,5 +2986,17 @@
     "title": "Summer intern, Index Design",
     "source": "Workday:S&P Global",
     "timestamp": "2026-12-02T03:10:16.128013+00:00"
+  },
+  {
+    "company": "Micron",
+    "title": "Intern - Mask Technology",
+    "source": "Workday:Micron",
+    "timestamp": "2026-12-02T08:40:18.106565+00:00"
+  },
+  {
+    "company": "Micron",
+    "title": "Intern - ID1 ATE PH PROCESS",
+    "source": "Workday:Micron",
+    "timestamp": "2026-12-02T08:40:18.106565+00:00"
   }
 ]
