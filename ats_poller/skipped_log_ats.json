@@ -1,23 +1,5 @@
 [
   {
-    "company": "Nvidia",
-    "title": "PCIe Design Verification Intern - Summer 2027",
-    "source": "Workday:Nvidia",
-    "timestamp": "2026-10-06T19:40:21.957363+00:00"
-  },
-  {
-    "company": "Figure AI",
-    "title": "Security Engineer Intern [Winter 2027]",
-    "source": "Greenhouse:Figure AI",
-    "timestamp": "2026-10-06T23:00:22.798154+00:00"
-  },
-  {
-    "company": "GE Vernova",
-    "title": "GE Vernova Battery Engineering & Technology Intern - Summer 2027",
-    "source": "Workday:GE Vernova",
-    "timestamp": "2026-10-06T23:25:16.027464+00:00"
-  },
-  {
     "company": "Illinois Tool Works",
     "title": "Designer/Drafter Intern",
     "source": "Workday:Illinois Tool Works",
@@ -2998,5 +2980,23 @@
     "title": "2027 AIMS BioARD Intern",
     "source": "SmartRecruiters:AbbVie",
     "timestamp": "2026-12-02T01:10:16.278803+00:00"
+  },
+  {
+    "company": "S&P Global",
+    "title": "Index Design Intern",
+    "source": "Workday:S&P Global",
+    "timestamp": "2026-12-02T03:10:16.128013+00:00"
+  },
+  {
+    "company": "S&P Global",
+    "title": "Index Management - Summer Intern",
+    "source": "Workday:S&P Global",
+    "timestamp": "2026-12-02T03:10:16.128013+00:00"
+  },
+  {
+    "company": "S&P Global",
+    "title": "Summer intern, Index Design",
+    "source": "Workday:S&P Global",
+    "timestamp": "2026-12-02T03:10:16.128013+00:00"
   }
 ]
