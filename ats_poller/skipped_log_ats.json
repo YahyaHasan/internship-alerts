@@ -1,11 +1,5 @@
 [
   {
-    "company": "Mastercard Campus",
-    "title": "Security Infrastructure Engineering & Architecture Intern, Summer 2027 \u2013 Arlington, VA, US",
-    "source": "Workday:Mastercard Campus",
-    "timestamp": "2026-10-07T14:40:17.856500+00:00"
-  },
-  {
     "company": "General Motors",
     "title": "2027 Summer Intern, Systems Engineer, ASD",
     "source": "Workday:General Motors",
@@ -2998,5 +2992,11 @@
     "title": "Cloud Services Intern",
     "source": "Workday:Red Hat",
     "timestamp": "2026-12-02T18:15:16.336907+00:00"
+  },
+  {
+    "company": "Boston Dynamics",
+    "title": "Technical Program Manager Intern",
+    "source": "Workday:Boston Dynamics",
+    "timestamp": "2026-12-03T00:00:22.653210+00:00"
   }
 ]
