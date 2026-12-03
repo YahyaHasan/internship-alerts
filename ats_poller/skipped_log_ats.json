@@ -1,11 +1,5 @@
 [
   {
-    "company": "PDT Partners",
-    "title": "Summer 2027 Quantitative Research Intern",
-    "source": "Greenhouse:PDT Partners",
-    "timestamp": "2026-10-07T20:20:17.908885+00:00"
-  },
-  {
     "company": "Human Computer Lab",
     "title": "Intern - Mechatronics Engineer",
     "source": "Ashby:Human Computer Lab",
@@ -2998,5 +2992,11 @@
     "title": "Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer",
     "source": "SmartRecruiters:Western Digital",
     "timestamp": "2026-12-03T17:10:16.378350+00:00"
+  },
+  {
+    "company": "Rockwell Automation",
+    "title": "Intern, Mechatronics & Electromagnetics",
+    "source": "Workday:Rockwell Automation",
+    "timestamp": "2026-12-03T22:00:23.518410+00:00"
   }
 ]
