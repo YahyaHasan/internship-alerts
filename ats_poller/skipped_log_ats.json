@@ -1,41 +1,5 @@
 [
   {
-    "company": "General Motors",
-    "title": "2027 Summer Intern, Systems Engineer, ASD",
-    "source": "Workday:General Motors",
-    "timestamp": "2026-10-07T15:35:16.456143+00:00"
-  },
-  {
-    "company": "Merck",
-    "title": "2027 Future Talent Program - Global Communications - Intern",
-    "source": "Workday:Merck",
-    "timestamp": "2026-10-07T16:10:17.978589+00:00"
-  },
-  {
-    "company": "General Motors",
-    "title": "2027 Summer Intern \u2013 AV Sensor Design, Release and Integration",
-    "source": "Workday:General Motors",
-    "timestamp": "2026-10-07T16:21:58.738102+00:00"
-  },
-  {
-    "company": "Marvell",
-    "title": "Business Process Mining & Intelligence Analyst Intern, BS - Summer 2027",
-    "source": "Workday:Marvell",
-    "timestamp": "2026-10-07T18:00:29.906190+00:00"
-  },
-  {
-    "company": "Analog Devices",
-    "title": "Process Sustaining Engineering Intern",
-    "source": "Workday:Analog Devices",
-    "timestamp": "2026-10-07T19:45:19.819352+00:00"
-  },
-  {
-    "company": "HPE",
-    "title": "Networking (Power) Intern",
-    "source": "Workday:HPE",
-    "timestamp": "2026-10-07T20:05:16.623788+00:00"
-  },
-  {
     "company": "HPE",
     "title": "ASIC Design Engineer Intern",
     "source": "Workday:HPE",
@@ -2998,5 +2962,41 @@
     "title": "Technical Program Manager Intern",
     "source": "Workday:Boston Dynamics",
     "timestamp": "2026-12-03T00:00:22.653210+00:00"
+  },
+  {
+    "company": "State Street",
+    "title": "Desktop Engineering Associate Intern - Full-time Internship (Jan - June 2027)",
+    "source": "Workday:State Street",
+    "timestamp": "2026-12-03T15:40:17.483227+00:00"
+  },
+  {
+    "company": "State Street",
+    "title": "Project Management Office Intern - Full-time Internship (Jan - June 2027)",
+    "source": "Workday:State Street",
+    "timestamp": "2026-12-03T15:40:17.483227+00:00"
+  },
+  {
+    "company": "State Street",
+    "title": "Global End User Experience - Workplace Technology Analyst, Full-time Internship (Jan - June 2027)",
+    "source": "Workday:State Street",
+    "timestamp": "2026-12-03T15:40:17.483227+00:00"
+  },
+  {
+    "company": "State Street",
+    "title": "State Street Enterprise Risk Management - Market Risk Internship - Summer 2027",
+    "source": "Workday:State Street",
+    "timestamp": "2026-12-03T15:40:17.483227+00:00"
+  },
+  {
+    "company": "State Street",
+    "title": "State Street Enterprise Risk Management - Interest Rate Risk Internship - Summer 2027",
+    "source": "Workday:State Street",
+    "timestamp": "2026-12-03T15:40:17.483227+00:00"
+  },
+  {
+    "company": "State Street",
+    "title": "State Street Product Office \u2013 Liquidity Product Team- Summer Internship 2027",
+    "source": "Workday:State Street",
+    "timestamp": "2026-12-03T15:40:17.483227+00:00"
   }
 ]
