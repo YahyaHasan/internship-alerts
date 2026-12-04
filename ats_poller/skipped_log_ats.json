@@ -1,11 +1,5 @@
 [
   {
-    "company": "AlixPartners",
-    "title": "Alumni Engagement Intern",
-    "source": "Greenhouse:AlixPartners",
-    "timestamp": "2026-10-08T13:45:19.454963+00:00"
-  },
-  {
     "company": "Rockwell Automation",
     "title": "Intern, Customer Response Engineering",
     "source": "Workday:Rockwell Automation",
@@ -2998,5 +2992,11 @@
     "title": "Project Management Intern",
     "source": "Workday:GE Vernova",
     "timestamp": "2026-12-04T06:10:14.558775+00:00"
+  },
+  {
+    "company": "Cadence",
+    "title": "Physical Security Engineer - internship",
+    "source": "Workday:Cadence",
+    "timestamp": "2026-12-04T20:05:13.670237+00:00"
   }
 ]
