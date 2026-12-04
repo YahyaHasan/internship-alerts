@@ -1,11 +1,5 @@
 [
   {
-    "company": "Human Computer Lab",
-    "title": "Intern - Mechatronics Engineer",
-    "source": "Ashby:Human Computer Lab",
-    "timestamp": "2026-10-07T21:20:25.939109+00:00"
-  },
-  {
     "company": "KLA",
     "title": "Product Development Applications Engineer Intern  (Broadband Plasma Division)",
     "source": "Workday:KLA",
@@ -2998,5 +2992,11 @@
     "title": "Intern, Mechatronics & Electromagnetics",
     "source": "Workday:Rockwell Automation",
     "timestamp": "2026-12-03T22:00:23.518410+00:00"
+  },
+  {
+    "company": "Crusoe",
+    "title": "Digital Design Intern",
+    "source": "Ashby:Crusoe",
+    "timestamp": "2026-12-04T00:15:14.515934+00:00"
   }
 ]
