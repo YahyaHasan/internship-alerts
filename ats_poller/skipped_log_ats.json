@@ -1,12 +1,6 @@
 [
   {
     "company": "AlixPartners",
-    "title": "AI & Data \u2013 Intern",
-    "source": "Greenhouse:AlixPartners",
-    "timestamp": "2026-10-08T10:05:17.836735+00:00"
-  },
-  {
-    "company": "AlixPartners",
     "title": "Alumni Engagement Intern",
     "source": "Greenhouse:AlixPartners",
     "timestamp": "2026-10-08T13:45:19.454963+00:00"
@@ -2998,5 +2992,11 @@
     "title": "Communications Intern",
     "source": "Ashby:Crusoe",
     "timestamp": "2026-12-04T00:35:15.187749+00:00"
+  },
+  {
+    "company": "GE Vernova",
+    "title": "Project Management Intern",
+    "source": "Workday:GE Vernova",
+    "timestamp": "2026-12-04T06:10:14.558775+00:00"
   }
 ]
