@@ -1,11 +1,5 @@
 [
   {
-    "company": "KLA",
-    "title": "Product Development Applications Engineer Intern  (Broadband Plasma Division)",
-    "source": "Workday:KLA",
-    "timestamp": "2026-10-07T23:05:17.923252+00:00"
-  },
-  {
     "company": "AlixPartners",
     "title": "AI & Data \u2013 Intern",
     "source": "Greenhouse:AlixPartners",
@@ -2998,5 +2992,11 @@
     "title": "Digital Design Intern",
     "source": "Ashby:Crusoe",
     "timestamp": "2026-12-04T00:15:14.515934+00:00"
+  },
+  {
+    "company": "Crusoe",
+    "title": "Communications Intern",
+    "source": "Ashby:Crusoe",
+    "timestamp": "2026-12-04T00:35:15.187749+00:00"
   }
 ]
