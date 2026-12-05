@@ -1,11 +1,5 @@
 [
   {
-    "company": "Merck",
-    "title": "2027 Future Talent Program - International Pricing Analytics - Intern",
-    "source": "Workday:Merck",
-    "timestamp": "2026-10-08T16:10:21.141404+00:00"
-  },
-  {
     "company": "Cadence",
     "title": "CST Application Engineer Intern - Physical Systems",
     "source": "Workday:Cadence",
@@ -2998,5 +2992,11 @@
     "title": "Automation and ServiceNow - Intern",
     "source": "Workday:Intel",
     "timestamp": "2026-12-05T04:50:17.309304+00:00"
+  },
+  {
+    "company": "General Motors",
+    "title": "2027 Summer Intern - AI Acceleration Engineering",
+    "source": "Workday:General Motors",
+    "timestamp": "2026-12-05T20:45:16.336999+00:00"
   }
 ]
