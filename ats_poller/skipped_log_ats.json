@@ -1,11 +1,5 @@
 [
   {
-    "company": "General Motors",
-    "title": "2027 Summer Intern, Fleet Reliability & Test Engineering, ASD",
-    "source": "Workday:General Motors",
-    "timestamp": "2026-10-08T16:05:17.364566+00:00"
-  },
-  {
     "company": "Merck",
     "title": "2027 Future Talent Program - International Pricing Analytics - Intern",
     "source": "Workday:Merck",
@@ -2998,5 +2992,11 @@
     "title": "Customer Success Launch Intern - Ops (Summer 2027)",
     "source": "Workday:CrowdStrike",
     "timestamp": "2026-12-05T00:50:14.823993+00:00"
+  },
+  {
+    "company": "Intel",
+    "title": "Automation and ServiceNow - Intern",
+    "source": "Workday:Intel",
+    "timestamp": "2026-12-05T04:50:17.309304+00:00"
   }
 ]
