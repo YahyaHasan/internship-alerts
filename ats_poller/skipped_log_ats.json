@@ -1,11 +1,5 @@
 [
   {
-    "company": "Cadence",
-    "title": "CST Application Engineer Intern - Physical Systems",
-    "source": "Workday:Cadence",
-    "timestamp": "2026-10-08T18:40:14.997239+00:00"
-  },
-  {
     "company": "Travelers",
     "title": "Business Insurance Intern: Underwriting Professional Development Program (UPDP)",
     "source": "Workday:Travelers",
@@ -2998,5 +2992,11 @@
     "title": "2027 Summer Intern - AI Acceleration Engineering",
     "source": "Workday:General Motors",
     "timestamp": "2026-12-05T20:45:16.336999+00:00"
+  },
+  {
+    "company": "3M",
+    "title": "2027 Undergraduate New Growth Ventures Market Discovery Intern",
+    "source": "Workday:3M",
+    "timestamp": "2026-12-06T00:50:17.305085+00:00"
   }
 ]
