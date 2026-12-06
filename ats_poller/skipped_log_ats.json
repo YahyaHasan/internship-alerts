@@ -6,12 +6,6 @@
     "timestamp": "2026-10-08T18:55:12.990208+00:00"
   },
   {
-    "company": "Travelers",
-    "title": "Business Insurance Intern: Underwriting Professional Development Program (UPDP)",
-    "source": "Workday:Travelers",
-    "timestamp": "2026-10-08T18:55:12.990208+00:00"
-  },
-  {
     "company": "Wabtec",
     "title": "Controls Engineering Intern",
     "source": "SmartRecruiters:Wabtec",
@@ -2998,5 +2992,11 @@
     "title": "2027 Undergraduate New Growth Ventures Market Discovery Intern",
     "source": "Workday:3M",
     "timestamp": "2026-12-06T00:50:17.305085+00:00"
+  },
+  {
+    "company": "Amgen",
+    "title": "Undergrad Intern - Commercialization Technology and Decision Support (Summer 2027)",
+    "source": "Workday:Amgen",
+    "timestamp": "2026-12-06T02:50:15.221268+00:00"
   }
 ]
