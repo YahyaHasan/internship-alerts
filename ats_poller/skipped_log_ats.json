@@ -1,23 +1,5 @@
 [
   {
-    "company": "Micron",
-    "title": "Intern - Fab Equipment Maintenance Technician",
-    "source": "Workday:Micron",
-    "timestamp": "2026-10-09T13:35:15.536559+00:00"
-  },
-  {
-    "company": "GE Vernova",
-    "title": "GE Vernova GSI Engineering Intern - Summer 2027",
-    "source": "Workday:GE Vernova",
-    "timestamp": "2026-10-09T14:00:23.484749+00:00"
-  },
-  {
-    "company": "Travelers",
-    "title": "Claim Professional Development Program Internship (CPDP Intern)",
-    "source": "Workday:Travelers",
-    "timestamp": "2026-10-09T15:35:14.376480+00:00"
-  },
-  {
     "company": "Travelers",
     "title": "Business Insurance Underwriting Professional Development Program Internship (BI UPDP Intern)",
     "source": "Workday:Travelers",
@@ -2998,5 +2980,23 @@
     "title": "2027 Customer Solutions Specialist (CSS) Intern",
     "source": "SmartRecruiters:AbbVie",
     "timestamp": "2026-12-07T19:50:14.806457+00:00"
+  },
+  {
+    "company": "Duolingo",
+    "title": "Creative Technology, Thrive Intern",
+    "source": "Greenhouse:Duolingo",
+    "timestamp": "2026-12-07T20:00:22.258639+00:00"
+  },
+  {
+    "company": "Duolingo",
+    "title": "Motion Designer Thrive Intern",
+    "source": "Greenhouse:Duolingo",
+    "timestamp": "2026-12-07T20:00:22.258639+00:00"
+  },
+  {
+    "company": "Duolingo",
+    "title": "Technical Animator, Thrive Intern",
+    "source": "Greenhouse:Duolingo",
+    "timestamp": "2026-12-07T20:00:22.258639+00:00"
   }
 ]
