@@ -1,11 +1,5 @@
 [
   {
-    "company": "Pinterest",
-    "title": "Solutions Engineer Intern 2027 (USA)",
-    "source": "Greenhouse:Pinterest",
-    "timestamp": "2026-10-08T20:10:15.844869+00:00"
-  },
-  {
     "company": "Gilead Sciences",
     "title": "Intern - CFO - IT (Cell Therapy: Kite)",
     "source": "Workday:Gilead Sciences",
@@ -2998,5 +2992,11 @@
     "title": "2027 Drug Product Design and Development Intern",
     "source": "SmartRecruiters:AbbVie",
     "timestamp": "2026-12-07T17:00:23.876022+00:00"
+  },
+  {
+    "company": "AbbVie",
+    "title": "2027 Drug Product Design and Development Intern",
+    "source": "SmartRecruiters:AbbVie",
+    "timestamp": "2026-12-07T17:05:13.819949+00:00"
   }
 ]
