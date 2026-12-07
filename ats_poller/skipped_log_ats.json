@@ -1,11 +1,5 @@
 [
   {
-    "company": "Wabtec",
-    "title": "Controls Engineering Intern",
-    "source": "SmartRecruiters:Wabtec",
-    "timestamp": "2026-10-08T20:00:22.898670+00:00"
-  },
-  {
     "company": "Pinterest",
     "title": "Solutions Engineer Intern 2027 (USA)",
     "source": "Greenhouse:Pinterest",
@@ -2998,5 +2992,11 @@
     "title": "Presales Systems Engineer Intern (Summer 2027 Internship)",
     "source": "Workday:Motorola Solutions",
     "timestamp": "2026-12-06T07:50:14.387171+00:00"
+  },
+  {
+    "company": "AbbVie",
+    "title": "2027 Drug Product Design and Development Intern",
+    "source": "SmartRecruiters:AbbVie",
+    "timestamp": "2026-12-07T17:00:23.876022+00:00"
   }
 ]
