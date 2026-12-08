@@ -1,35 +1,5 @@
 [
   {
-    "company": "Travelers",
-    "title": "Business Insurance Intern: Underwriting Professional Development Program (UPDP)",
-    "source": "Workday:Travelers",
-    "timestamp": "2026-10-09T18:35:13.396598+00:00"
-  },
-  {
-    "company": "Travelers",
-    "title": "Bond and Specialty Insurance Intern: Underwriting Professional Development Program (UPDP)",
-    "source": "Workday:Travelers",
-    "timestamp": "2026-10-09T18:45:15.865159+00:00"
-  },
-  {
-    "company": "HPE",
-    "title": "ASIC Engineer Intern",
-    "source": "Workday:HPE",
-    "timestamp": "2026-10-09T19:05:34.925559+00:00"
-  },
-  {
-    "company": "Travelers",
-    "title": "Claim Professional Development Program Intern",
-    "source": "Workday:Travelers",
-    "timestamp": "2026-10-09T19:15:17.332511+00:00"
-  },
-  {
-    "company": "Travelers",
-    "title": "Claim Professional Development Program Intern",
-    "source": "Workday:Travelers",
-    "timestamp": "2026-10-09T19:15:17.332511+00:00"
-  },
-  {
     "company": "Micron",
     "title": "Intern - SSD Firmware - CICD",
     "source": "Workday:Micron",
@@ -2998,5 +2968,35 @@
     "title": "2027 Global Knowledge Management & Digital Collaboration Intern",
     "source": "SmartRecruiters:AbbVie",
     "timestamp": "2026-12-08T18:50:17.213212+00:00"
+  },
+  {
+    "company": "Bristol-Myers Squibb",
+    "title": "Translational Biomarker Informatics Intern (Neuroscience)",
+    "source": "Workday:Bristol-Myers Squibb",
+    "timestamp": "2026-12-08T21:05:14.440664+00:00"
+  },
+  {
+    "company": "Bristol-Myers Squibb",
+    "title": "Computational Sciences Intern: Protein-Ligand Energetics",
+    "source": "Workday:Bristol-Myers Squibb",
+    "timestamp": "2026-12-08T21:05:14.440664+00:00"
+  },
+  {
+    "company": "Bristol-Myers Squibb",
+    "title": "Summer Intern, iPSC-Derived Neuronal Models (Translational Development)",
+    "source": "Workday:Bristol-Myers Squibb",
+    "timestamp": "2026-12-08T21:05:14.440664+00:00"
+  },
+  {
+    "company": "Bristol-Myers Squibb",
+    "title": "Quantitative Biology Intern: Target Discovery & Combination Assessment",
+    "source": "Workday:Bristol-Myers Squibb",
+    "timestamp": "2026-12-08T21:05:14.440664+00:00"
+  },
+  {
+    "company": "Bristol-Myers Squibb",
+    "title": "Undergraduate Intern: CNS Relevance of Blood-Based Epigenetic Biomarkers",
+    "source": "Workday:Bristol-Myers Squibb",
+    "timestamp": "2026-12-08T21:05:14.440664+00:00"
   }
 ]
