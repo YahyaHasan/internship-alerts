@@ -1,11 +1,5 @@
 [
   {
-    "company": "Otis Worldwide",
-    "title": "Government Relations Intern (Part-time)",
-    "source": "Workday:Otis Worldwide",
-    "timestamp": "2026-10-09T18:05:16.009251+00:00"
-  },
-  {
     "company": "Travelers",
     "title": "Business Insurance Intern: Underwriting Professional Development Program (UPDP)",
     "source": "Workday:Travelers",
@@ -2998,5 +2992,11 @@
     "title": "Supplier Industrialization Engineering Intern",
     "source": "Ashby:Base Power",
     "timestamp": "2026-12-08T15:50:20.734732+00:00"
+  },
+  {
+    "company": "AbbVie",
+    "title": "2027 Global Knowledge Management & Digital Collaboration Intern",
+    "source": "SmartRecruiters:AbbVie",
+    "timestamp": "2026-12-08T18:50:17.213212+00:00"
   }
 ]
