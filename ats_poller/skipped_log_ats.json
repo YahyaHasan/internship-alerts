@@ -1,11 +1,5 @@
 [
   {
-    "company": "Travelers",
-    "title": "Bond and Specialty Insurance Intern: Underwriting Professional Development Program",
-    "source": "Workday:Travelers",
-    "timestamp": "2026-10-09T21:45:13.793922+00:00"
-  },
-  {
     "company": "Affirm",
     "title": "IT Engineer Intern (Early Careers Summer 2027)",
     "source": "Greenhouse:Affirm",
@@ -2998,5 +2992,11 @@
     "title": "Intern, Spacecraft Systems Engineering",
     "source": "Greenhouse:Planet Labs",
     "timestamp": "2026-12-08T22:55:13.289278+00:00"
+  },
+  {
+    "company": "Zoox",
+    "title": "UX Researcher Intern, Rider Experience [Summer 2027]",
+    "source": "Lever:Zoox",
+    "timestamp": "2026-12-08T23:10:16.287644+00:00"
   }
 ]
