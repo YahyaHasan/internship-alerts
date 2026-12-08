@@ -1,11 +1,5 @@
 [
   {
-    "company": "General Motors",
-    "title": "2027 Summer Intern, Onboard Autonomy, Embodied AI",
-    "source": "Workday:General Motors",
-    "timestamp": "2026-10-09T17:35:14.179757+00:00"
-  },
-  {
     "company": "Otis Worldwide",
     "title": "Government Relations Intern (Part-time)",
     "source": "Workday:Otis Worldwide",
@@ -2998,5 +2992,11 @@
     "title": "2027 - AI and People Transformation Intern, NYC",
     "source": "Greenhouse:MongoDB",
     "timestamp": "2026-12-08T13:55:16.868328+00:00"
+  },
+  {
+    "company": "Base Power",
+    "title": "Supplier Industrialization Engineering Intern",
+    "source": "Ashby:Base Power",
+    "timestamp": "2026-12-08T15:50:20.734732+00:00"
   }
 ]
