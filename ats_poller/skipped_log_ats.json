@@ -1,11 +1,5 @@
 [
   {
-    "company": "Affirm",
-    "title": "IT Engineer Intern (Early Careers Summer 2027)",
-    "source": "Greenhouse:Affirm",
-    "timestamp": "2026-10-09T21:50:17.156223+00:00"
-  },
-  {
     "company": "Databricks",
     "title": "Evergreen  - Product Design Intern (2027 Start)",
     "source": "Greenhouse:Databricks",
@@ -2998,5 +2992,11 @@
     "title": "UX Researcher Intern, Rider Experience [Summer 2027]",
     "source": "Lever:Zoox",
     "timestamp": "2026-12-08T23:10:16.287644+00:00"
+  },
+  {
+    "company": "Lucid Motors",
+    "title": "Intern, Supplier Industrialization Engineer, Summer 2027 ",
+    "source": "Greenhouse:Lucid Motors",
+    "timestamp": "2026-12-08T23:35:22.941802+00:00"
   }
 ]
