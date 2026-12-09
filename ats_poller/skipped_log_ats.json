@@ -1,12 +1,6 @@
 [
   {
     "company": "General Motors",
-    "title": "2027 Summer Intern - Research and Development - Defense Lab Support",
-    "source": "Workday:General Motors",
-    "timestamp": "2026-10-12T15:35:13.444566+00:00"
-  },
-  {
-    "company": "General Motors",
     "title": "2027 Summer Intern - Research and Development - Physical Metallurgist (Steels)",
     "source": "Workday:General Motors",
     "timestamp": "2026-10-12T15:35:13.444566+00:00"
@@ -2998,5 +2992,11 @@
     "title": "System Engineer Intern",
     "source": "Ashby:Cerebras",
     "timestamp": "2026-12-09T17:05:14.877687+00:00"
+  },
+  {
+    "company": "Cerebras",
+    "title": "SI/PI Intern",
+    "source": "Ashby:Cerebras",
+    "timestamp": "2026-12-09T17:10:25.308068+00:00"
   }
 ]
