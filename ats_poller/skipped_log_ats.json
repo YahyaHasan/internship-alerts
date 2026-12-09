@@ -1,12 +1,6 @@
 [
   {
     "company": "General Motors",
-    "title": "2027 Summer Intern \u2013 Research and Development - Nondestructive Evaluation",
-    "source": "Workday:General Motors",
-    "timestamp": "2026-10-12T15:35:13.444566+00:00"
-  },
-  {
-    "company": "General Motors",
     "title": "2027 Summer Intern - Research and Development - Defense Lab Support",
     "source": "Workday:General Motors",
     "timestamp": "2026-10-12T15:35:13.444566+00:00"
@@ -2998,5 +2992,11 @@
     "title": "Ops Launch Intern Summer 2027",
     "source": "Workday:CrowdStrike",
     "timestamp": "2026-12-09T16:05:14.142822+00:00"
+  },
+  {
+    "company": "Cerebras",
+    "title": "System Engineer Intern",
+    "source": "Ashby:Cerebras",
+    "timestamp": "2026-12-09T17:05:14.877687+00:00"
   }
 ]
