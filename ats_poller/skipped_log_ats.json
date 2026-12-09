@@ -1,18 +1,6 @@
 [
   {
     "company": "General Motors",
-    "title": "2027 Summer Intern - Research and Development - Connected Vehicle Systems",
-    "source": "Workday:General Motors",
-    "timestamp": "2026-10-12T15:35:13.444566+00:00"
-  },
-  {
-    "company": "General Motors",
-    "title": "2027 Summer Intern - Research and Development - Driving Simulation, Automated Driving-Enabled Vehicles",
-    "source": "Workday:General Motors",
-    "timestamp": "2026-10-12T15:35:13.444566+00:00"
-  },
-  {
-    "company": "General Motors",
     "title": "2027 Summer Intern \u2013 Research and Developement \u2013 Display Optical Simulation",
     "source": "Workday:General Motors",
     "timestamp": "2026-10-12T15:35:13.444566+00:00"
@@ -2998,5 +2986,17 @@
     "title": "2027 Future Talent Program - Discovery Oncology - Intern",
     "source": "Workday:Merck",
     "timestamp": "2026-12-09T19:45:16.965005+00:00"
+  },
+  {
+    "company": "State Street",
+    "title": "State Street - North America Asset Manager Relationship Management - Summer Internship 2027",
+    "source": "Workday:State Street",
+    "timestamp": "2026-12-09T21:45:15.829066+00:00"
+  },
+  {
+    "company": "State Street",
+    "title": "State Street Enterprise Risk Management - Strategic Risk - Summer Internship 2027",
+    "source": "Workday:State Street",
+    "timestamp": "2026-12-09T21:45:15.829066+00:00"
   }
 ]
