@@ -1,11 +1,5 @@
 [
   {
-    "company": "General Motors",
-    "title": "2027 Summer Intern - Research and Development - Defense Lab Modeling and Simulation",
-    "source": "Workday:General Motors",
-    "timestamp": "2026-10-12T15:35:13.444566+00:00"
-  },
-  {
     "company": "Figure AI",
     "title": "Deployment Engineering Intern",
     "source": "Greenhouse:Figure AI",
@@ -2998,5 +2992,11 @@
     "title": "Illustration Art Intern, Teamfight Tactics - Summer 2027",
     "source": "Greenhouse:Riot Games",
     "timestamp": "2026-12-09T22:40:15.701136+00:00"
+  },
+  {
+    "company": "OpusClip",
+    "title": "Chief of Staff Intern",
+    "source": "Ashby:OpusClip",
+    "timestamp": "2026-12-09T23:40:19.359268+00:00"
   }
 ]
