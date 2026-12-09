@@ -1,11 +1,5 @@
 [
   {
-    "company": "Databricks",
-    "title": "Evergreen  - Product Design Intern (2027 Start)",
-    "source": "Greenhouse:Databricks",
-    "timestamp": "2026-10-09T23:10:18.123185+00:00"
-  },
-  {
     "company": "Helsing",
     "title": "Communications Intern",
     "source": "Greenhouse:Helsing",
@@ -2998,5 +2992,11 @@
     "title": "Intern, Supplier Industrialization Engineer, Summer 2027 ",
     "source": "Greenhouse:Lucid Motors",
     "timestamp": "2026-12-08T23:35:22.941802+00:00"
+  },
+  {
+    "company": "Illinois Tool Works",
+    "title": "Design Engineering Intern",
+    "source": "Workday:Illinois Tool Works",
+    "timestamp": "2026-12-09T10:40:15.955901+00:00"
   }
 ]
