@@ -1,11 +1,5 @@
 [
   {
-    "company": "Figure AI",
-    "title": "Deployment Engineering Intern",
-    "source": "Greenhouse:Figure AI",
-    "timestamp": "2026-10-12T17:10:24.510662+00:00"
-  },
-  {
     "company": "Gilead Sciences",
     "title": "Intern - CFO - IT (Commercial Data & AICOE)",
     "source": "Workday:Gilead Sciences",
@@ -2998,5 +2992,11 @@
     "title": "Chief of Staff Intern",
     "source": "Ashby:OpusClip",
     "timestamp": "2026-12-09T23:40:19.359268+00:00"
+  },
+  {
+    "company": "IQVIA",
+    "title": "\u771f\u5b9e\u4e16\u754c\u6570\u5b57\u5316\u6280\u672f\u5b9e\u4e60\u751f Real World Digital & Tech Intern",
+    "source": "Workday:IQVIA",
+    "timestamp": "2026-12-10T04:15:15.598120+00:00"
   }
 ]
