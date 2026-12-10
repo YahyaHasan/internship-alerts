@@ -1,11 +1,5 @@
 [
   {
-    "company": "General Motors",
-    "title": "2027 Summer Intern \u2013 Program Management, GM Defense ,",
-    "source": "Workday:General Motors",
-    "timestamp": "2026-10-12T19:05:14.058001+00:00"
-  },
-  {
     "company": "HPE",
     "title": "HPC/AI Systems Service Process Improvement Engineer Intern",
     "source": "Workday:HPE",
@@ -2998,5 +2992,11 @@
     "title": "AI intern",
     "source": "Workday:Intel",
     "timestamp": "2026-12-10T18:40:15.519289+00:00"
+  },
+  {
+    "company": "Etched",
+    "title": "Datapath Architecture Intern",
+    "source": "Ashby:Etched",
+    "timestamp": "2026-12-10T22:05:15.165058+00:00"
   }
 ]
