@@ -1,11 +1,5 @@
 [
   {
-    "company": "Gilead Sciences",
-    "title": "Intern - CFO - IT (Commercial Data & AICOE)",
-    "source": "Workday:Gilead Sciences",
-    "timestamp": "2026-10-12T17:15:17.329818+00:00"
-  },
-  {
     "company": "Bristol-Myers Squibb",
     "title": "Equipment Engineering Intern \u2013 Summer 2027",
     "source": "Workday:Bristol-Myers Squibb",
@@ -2998,5 +2992,11 @@
     "title": "\u771f\u5b9e\u4e16\u754c\u6570\u5b57\u5316\u6280\u672f\u5b9e\u4e60\u751f Real World Digital & Tech Intern",
     "source": "Workday:IQVIA",
     "timestamp": "2026-12-10T04:15:15.598120+00:00"
+  },
+  {
+    "company": "Biogen",
+    "title": "Intern, Biostatistics",
+    "source": "Workday:Biogen",
+    "timestamp": "2026-12-10T04:40:15.404951+00:00"
   }
 ]
