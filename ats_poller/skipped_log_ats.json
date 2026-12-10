@@ -1,11 +1,5 @@
 [
   {
-    "company": "Bristol-Myers Squibb",
-    "title": "Regulatory Affairs Intern",
-    "source": "Workday:Bristol-Myers Squibb",
-    "timestamp": "2026-10-12T17:50:16.296050+00:00"
-  },
-  {
     "company": "DV Trading",
     "title": "Data Center Engineer Intern - Summer 2027",
     "source": "Greenhouse:DV Trading",
@@ -2998,5 +2992,11 @@
     "title": "Supplier Development Intern",
     "source": "Workday:Boston Dynamics",
     "timestamp": "2026-12-10T06:40:15.446196+00:00"
+  },
+  {
+    "company": "Stryker",
+    "title": "R&D Engineering Intern",
+    "source": "Workday:Stryker",
+    "timestamp": "2026-12-10T11:20:17.670531+00:00"
   }
 ]
