@@ -1,12 +1,6 @@
 [
   {
     "company": "Bristol-Myers Squibb",
-    "title": "Equipment Engineering Intern \u2013 Summer 2027",
-    "source": "Workday:Bristol-Myers Squibb",
-    "timestamp": "2026-10-12T17:30:18.746805+00:00"
-  },
-  {
-    "company": "Bristol-Myers Squibb",
     "title": "Regulatory Affairs Intern",
     "source": "Workday:Bristol-Myers Squibb",
     "timestamp": "2026-10-12T17:50:16.296050+00:00"
@@ -2998,5 +2992,11 @@
     "title": "Intern, Biostatistics",
     "source": "Workday:Biogen",
     "timestamp": "2026-12-10T04:40:15.404951+00:00"
+  },
+  {
+    "company": "Boston Dynamics",
+    "title": "Supplier Development Intern",
+    "source": "Workday:Boston Dynamics",
+    "timestamp": "2026-12-10T06:40:15.446196+00:00"
   }
 ]
