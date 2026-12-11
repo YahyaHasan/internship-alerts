@@ -1,29 +1,5 @@
 [
   {
-    "company": "Expedia",
-    "title": "Security Engineering Intern - 2027 - Seattle",
-    "source": "Workday:Expedia",
-    "timestamp": "2026-10-12T22:15:17.237546+00:00"
-  },
-  {
-    "company": "Nvidia",
-    "title": "Differentiable Simulation Research Intern - Summer 2027",
-    "source": "Workday:Nvidia",
-    "timestamp": "2026-10-12T23:35:16.118067+00:00"
-  },
-  {
-    "company": "Rocket Lab",
-    "title": "Ground Systems Engineering Intern Spring 2027",
-    "source": "Greenhouse:Rocket Lab",
-    "timestamp": "2026-10-13T00:45:16.106741+00:00"
-  },
-  {
-    "company": "HPE",
-    "title": "VLSI Logic Design Intern",
-    "source": "Workday:HPE",
-    "timestamp": "2026-10-13T01:35:14.426825+00:00"
-  },
-  {
     "company": "HPE",
     "title": "ASIC Verification Engineering Intern",
     "source": "Workday:HPE",
@@ -2998,5 +2974,29 @@
     "title": "Product Specialist Immunology Intern",
     "source": "SmartRecruiters:AbbVie",
     "timestamp": "2026-12-11T09:15:21.963532+00:00"
+  },
+  {
+    "company": "S&P Global",
+    "title": "Agribusiness Intern - Geography",
+    "source": "Workday:S&P Global",
+    "timestamp": "2026-12-11T15:30:20.194726+00:00"
+  },
+  {
+    "company": "S&P Global",
+    "title": "Agribusiness Intern - Agronomist",
+    "source": "Workday:S&P Global",
+    "timestamp": "2026-12-11T15:30:20.194726+00:00"
+  },
+  {
+    "company": "S&P Global",
+    "title": "Agribusiness Intern - Economist/Agronomist",
+    "source": "Workday:S&P Global",
+    "timestamp": "2026-12-11T15:30:20.194726+00:00"
+  },
+  {
+    "company": "S&P Global",
+    "title": "Summer Intern, Americas Client Coverage",
+    "source": "Workday:S&P Global",
+    "timestamp": "2026-12-11T15:30:20.194726+00:00"
   }
 ]
