@@ -1,17 +1,5 @@
 [
   {
-    "company": "HPE",
-    "title": "HPC/AI System Admin HW/SW Service Engineer Intern",
-    "source": "Workday:HPE",
-    "timestamp": "2026-10-12T19:15:16.982837+00:00"
-  },
-  {
-    "company": "Rocket Lab",
-    "title": "Export Compliance Intern Spring 2027",
-    "source": "Greenhouse:Rocket Lab",
-    "timestamp": "2026-10-12T19:25:14.848189+00:00"
-  },
-  {
     "company": "Micron",
     "title": "Intern - Yield Enhancement  Engineer",
     "source": "Workday:Micron",
@@ -2998,5 +2986,17 @@
     "title": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
     "source": "Greenhouse:Lucid Motors",
     "timestamp": "2026-12-11T00:05:23.176174+00:00"
+  },
+  {
+    "company": "Adobe",
+    "title": "2027 Intern - Design Engineer",
+    "source": "Workday:Adobe",
+    "timestamp": "2026-12-11T02:55:15.931240+00:00"
+  },
+  {
+    "company": "Adobe",
+    "title": "2027 Intern - Design Program Manager",
+    "source": "Workday:Adobe",
+    "timestamp": "2026-12-11T02:55:15.931240+00:00"
   }
 ]
