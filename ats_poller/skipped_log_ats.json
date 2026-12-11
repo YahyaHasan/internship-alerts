@@ -1,12 +1,6 @@
 [
   {
     "company": "HPE",
-    "title": "HPC/AI Systems Service Process Improvement Engineer Intern",
-    "source": "Workday:HPE",
-    "timestamp": "2026-10-12T19:15:16.982837+00:00"
-  },
-  {
-    "company": "HPE",
     "title": "HPC/AI System Admin HW/SW Service Engineer Intern",
     "source": "Workday:HPE",
     "timestamp": "2026-10-12T19:15:16.982837+00:00"
@@ -2998,5 +2992,11 @@
     "title": "Datapath Architecture Intern",
     "source": "Ashby:Etched",
     "timestamp": "2026-12-10T22:05:15.165058+00:00"
+  },
+  {
+    "company": "Lucid Motors",
+    "title": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
+    "source": "Greenhouse:Lucid Motors",
+    "timestamp": "2026-12-11T00:05:23.176174+00:00"
   }
 ]
