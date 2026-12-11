@@ -1,11 +1,5 @@
 [
   {
-    "company": "Micron",
-    "title": "Intern - ID1 ATE PI Engineer",
-    "source": "Workday:Micron",
-    "timestamp": "2026-10-12T21:05:14.647804+00:00"
-  },
-  {
     "company": "Expedia",
     "title": "Security Engineering Intern - 2027 - Seattle",
     "source": "Workday:Expedia",
@@ -2998,5 +2992,11 @@
     "title": "Product Specialist Immunology Intern",
     "source": "SmartRecruiters:AbbVie",
     "timestamp": "2026-12-11T09:10:17.092178+00:00"
+  },
+  {
+    "company": "AbbVie",
+    "title": "Product Specialist Immunology Intern",
+    "source": "SmartRecruiters:AbbVie",
+    "timestamp": "2026-12-11T09:15:21.963532+00:00"
   }
 ]
