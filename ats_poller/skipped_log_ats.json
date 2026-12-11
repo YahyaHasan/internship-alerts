@@ -1,12 +1,6 @@
 [
   {
     "company": "Micron",
-    "title": "Intern - Yield Enhancement  Engineer",
-    "source": "Workday:Micron",
-    "timestamp": "2026-10-12T20:55:14.327910+00:00"
-  },
-  {
-    "company": "Micron",
     "title": "Intern - ID1 ATE PI Engineer",
     "source": "Workday:Micron",
     "timestamp": "2026-10-12T21:05:14.647804+00:00"
@@ -2998,5 +2992,11 @@
     "title": "2027 Intern - Design Program Manager",
     "source": "Workday:Adobe",
     "timestamp": "2026-12-11T02:55:15.931240+00:00"
+  },
+  {
+    "company": "AbbVie",
+    "title": "Product Specialist Immunology Intern",
+    "source": "SmartRecruiters:AbbVie",
+    "timestamp": "2026-12-11T09:10:17.092178+00:00"
   }
 ]
