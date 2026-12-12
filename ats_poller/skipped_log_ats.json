@@ -1,12 +1,6 @@
 [
   {
     "company": "HPE",
-    "title": "ASIC Intern",
-    "source": "Workday:HPE",
-    "timestamp": "2026-10-13T01:55:13.415363+00:00"
-  },
-  {
-    "company": "HPE",
     "title": "VLSI Logic Design Intern",
     "source": "Workday:HPE",
     "timestamp": "2026-10-13T01:55:13.415363+00:00"
@@ -2998,5 +2992,11 @@
     "title": "Membrane Science Internship - Summer 2027",
     "source": "Ashby:Vital Lyfe",
     "timestamp": "2026-12-11T22:40:14.295049+00:00"
+  },
+  {
+    "company": "Pinterest",
+    "title": "Product Manager Intern 2027 (USA)",
+    "source": "Greenhouse:Pinterest",
+    "timestamp": "2026-12-12T00:15:16.188798+00:00"
   }
 ]
