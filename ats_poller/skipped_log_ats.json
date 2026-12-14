@@ -3,12 +3,6 @@
     "company": "Travelers",
     "title": "Business Insurance Underwriting Professional Development Program (BI UPDP) Internship",
     "source": "Workday:Travelers",
-    "timestamp": "2026-10-13T16:25:13.313198+00:00"
-  },
-  {
-    "company": "Travelers",
-    "title": "Business Insurance Underwriting Professional Development Program (BI UPDP) Internship",
-    "source": "Workday:Travelers",
     "timestamp": "2026-10-13T17:25:14.225012+00:00"
   },
   {
@@ -2998,5 +2992,11 @@
     "title": "Intern: Application Engineering - CAE Structural Simulation",
     "source": "Workday:Cadence",
     "timestamp": "2026-12-14T09:20:15.016122+00:00"
+  },
+  {
+    "company": "Ciena",
+    "title": "Services Academy Intern",
+    "source": "Workday:Ciena",
+    "timestamp": "2026-12-14T16:55:13.897879+00:00"
   }
 ]
