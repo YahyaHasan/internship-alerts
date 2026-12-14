@@ -1,11 +1,5 @@
 [
   {
-    "company": "Fidelity",
-    "title": "Intern, Investor Center - St. Louis, MO",
-    "source": "Workday:Fidelity",
-    "timestamp": "2026-10-13T21:15:16.241959+00:00"
-  },
-  {
     "company": "Point72",
     "title": "2027 Summer Internship - Fundamental Researcher, Canvas",
     "source": "Greenhouse:Point72",
@@ -2998,5 +2992,11 @@
     "title": "2027 Intern - Design Program Manager, Internal Communications",
     "source": "Workday:Adobe",
     "timestamp": "2026-12-14T20:30:18.110524+00:00"
+  },
+  {
+    "company": "Eurofins",
+    "title": "BioSafety Intern",
+    "source": "SmartRecruiters:Eurofins",
+    "timestamp": "2026-12-14T21:00:23.462618+00:00"
   }
 ]
