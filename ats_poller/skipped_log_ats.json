@@ -1,12 +1,6 @@
 [
   {
     "company": "Merck",
-    "title": "2027 Future Talent Program - Global Lung Medical Affairs - Intern",
-    "source": "Workday:Merck",
-    "timestamp": "2026-10-14T16:10:20.244376+00:00"
-  },
-  {
-    "company": "Merck",
     "title": "2027 Future Talent Program - Global Communications Intern (AI focus) - Intern",
     "source": "Workday:Merck",
     "timestamp": "2026-10-14T16:10:20.244376+00:00"
@@ -2998,5 +2992,11 @@
     "title": "Stability Intern",
     "source": "SmartRecruiters:Eurofins",
     "timestamp": "2026-12-14T21:30:19.603979+00:00"
+  },
+  {
+    "company": "Eurofins",
+    "title": "Chemistry Intern",
+    "source": "SmartRecruiters:Eurofins",
+    "timestamp": "2026-12-14T21:35:13.306851+00:00"
   }
 ]
