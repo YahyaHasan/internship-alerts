@@ -1,11 +1,5 @@
 [
   {
-    "company": "Micron",
-    "title": "Intern - Equipment Engineer",
-    "source": "Workday:Micron",
-    "timestamp": "2026-10-13T20:05:20.483006+00:00"
-  },
-  {
     "company": "KLA",
     "title": "Product Development Intern - Electron Beam Instrumentation",
     "source": "Workday:KLA",
@@ -2998,5 +2992,11 @@
     "title": "Sample Storage Internship",
     "source": "SmartRecruiters:Eurofins",
     "timestamp": "2026-12-14T18:40:15.964393+00:00"
+  },
+  {
+    "company": "Figure AI",
+    "title": "Systems Integration Engineer Intern",
+    "source": "Greenhouse:Figure AI",
+    "timestamp": "2026-12-14T19:05:15.741836+00:00"
   }
 ]
