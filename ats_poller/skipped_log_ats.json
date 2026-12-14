@@ -1,29 +1,5 @@
 [
   {
-    "company": "Micron",
-    "title": "Equipment Engineer Intern - SHPE",
-    "source": "Workday:Micron",
-    "timestamp": "2026-10-13T13:35:15.522870+00:00"
-  },
-  {
-    "company": "Micron",
-    "title": "Equipment Engineer Intern - SHPE",
-    "source": "Workday:Micron",
-    "timestamp": "2026-10-13T13:35:15.522870+00:00"
-  },
-  {
-    "company": "Micron",
-    "title": "Equipment Engineer Intern - SHPE",
-    "source": "Workday:Micron",
-    "timestamp": "2026-10-13T13:35:15.522870+00:00"
-  },
-  {
-    "company": "KLA",
-    "title": "Precision Motion Control Intern",
-    "source": "Workday:KLA",
-    "timestamp": "2026-10-13T14:00:23.243484+00:00"
-  },
-  {
     "company": "Travelers",
     "title": "Business Insurance Underwriting Professional Development Program (BI UPDP) Internship",
     "source": "Workday:Travelers",
@@ -2998,5 +2974,29 @@
     "title": "Test Engineering Summer Internship 2027",
     "source": "Workday:Motorola Solutions",
     "timestamp": "2026-12-13T19:05:15.539720+00:00"
+  },
+  {
+    "company": "Cadence",
+    "title": "Intern-CST",
+    "source": "Workday:Cadence",
+    "timestamp": "2026-12-14T09:20:15.016122+00:00"
+  },
+  {
+    "company": "Cadence",
+    "title": "Intern Design Engineering",
+    "source": "Workday:Cadence",
+    "timestamp": "2026-12-14T09:20:15.016122+00:00"
+  },
+  {
+    "company": "Cadence",
+    "title": "Intern - Design Engineering",
+    "source": "Workday:Cadence",
+    "timestamp": "2026-12-14T09:20:15.016122+00:00"
+  },
+  {
+    "company": "Cadence",
+    "title": "Intern: Application Engineering - CAE Structural Simulation",
+    "source": "Workday:Cadence",
+    "timestamp": "2026-12-14T09:20:15.016122+00:00"
   }
 ]
