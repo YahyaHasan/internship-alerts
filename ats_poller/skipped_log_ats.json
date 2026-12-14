@@ -1,12 +1,6 @@
 [
   {
     "company": "Point72",
-    "title": "2027 Summer Internship - Fundamental Researcher, Canvas",
-    "source": "Greenhouse:Point72",
-    "timestamp": "2026-10-14T14:20:18.920440+00:00"
-  },
-  {
-    "company": "Point72",
     "title": "2027 Summer Internship - Sector Analyst, Proprietary Research",
     "source": "Greenhouse:Point72",
     "timestamp": "2026-10-14T14:20:18.920440+00:00"
@@ -2998,5 +2992,11 @@
     "title": "BioSafety Intern",
     "source": "SmartRecruiters:Eurofins",
     "timestamp": "2026-12-14T21:00:23.462618+00:00"
+  },
+  {
+    "company": "Eurofins",
+    "title": "BioSafety Intern",
+    "source": "SmartRecruiters:Eurofins",
+    "timestamp": "2026-12-14T21:20:17.034545+00:00"
   }
 ]
