@@ -1,12 +1,6 @@
 [
   {
     "company": "Rockwell Automation",
-    "title": "Intern, Test Engineering (Milwaukee, WI)",
-    "source": "Workday:Rockwell Automation",
-    "timestamp": "2026-10-14T22:25:13.977896+00:00"
-  },
-  {
-    "company": "Rockwell Automation",
     "title": "Intern, Field Service (LCS)",
     "source": "Workday:Rockwell Automation",
     "timestamp": "2026-10-14T22:35:13.975189+00:00"
@@ -2998,5 +2992,11 @@
     "title": "2027 Internship, Summer - Academy Strength & Conditioning",
     "source": "SmartRecruiters:Red Bull",
     "timestamp": "2026-12-15T06:10:17.910066+00:00"
+  },
+  {
+    "company": "Red Bull",
+    "title": "2027 Internship, Summer - Box Office",
+    "source": "SmartRecruiters:Red Bull",
+    "timestamp": "2026-12-15T06:15:14.273130+00:00"
   }
 ]
