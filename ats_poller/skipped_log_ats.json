@@ -1,11 +1,5 @@
 [
   {
-    "company": "Illinois Tool Works",
-    "title": "Textile Engineer Intern",
-    "source": "Workday:Illinois Tool Works",
-    "timestamp": "2026-10-14T18:45:19.353513+00:00"
-  },
-  {
     "company": "Cadence",
     "title": "CST Application Engineer Intern - Systems ATX",
     "source": "Workday:Cadence",
@@ -2998,5 +2992,11 @@
     "title": "Laboratory Intern",
     "source": "SmartRecruiters:Eurofins",
     "timestamp": "2026-12-14T22:25:38.093864+00:00"
+  },
+  {
+    "company": "Skydio",
+    "title": "Camera Systems Engineering Intern - Summer 2027",
+    "source": "Ashby:Skydio",
+    "timestamp": "2026-12-15T00:35:12.527926+00:00"
   }
 ]
