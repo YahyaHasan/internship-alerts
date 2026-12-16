@@ -1,11 +1,5 @@
 [
   {
-    "company": "Cigna",
-    "title": "Healthcare Analytics Summer Intern - Morris Plains, NJ - Start Date: May 24, 2027",
-    "source": "Workday:Cigna",
-    "timestamp": "2026-10-15T18:00:22.432508+00:00"
-  },
-  {
     "company": "General Matter",
     "title": "Summer 2027 Internship - Information Security Engineer",
     "source": "Greenhouse:General Matter",
@@ -2998,5 +2992,11 @@
     "title": "Intern, IT Applications Engineering, Summer 2027",
     "source": "Greenhouse:Lucid Motors",
     "timestamp": "2026-12-16T01:10:14.702775+00:00"
+  },
+  {
+    "company": "Micron",
+    "title": "Intern - TSE KEG Engineer",
+    "source": "Workday:Micron",
+    "timestamp": "2026-12-16T15:55:24.508250+00:00"
   }
 ]
