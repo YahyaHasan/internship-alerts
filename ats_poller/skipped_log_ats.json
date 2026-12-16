@@ -1,11 +1,5 @@
 [
   {
-    "company": "Motorola Solutions",
-    "title": "Presales Systems Engineer - 2027 Internship",
-    "source": "Workday:Motorola Solutions",
-    "timestamp": "2026-10-15T15:20:18.576674+00:00"
-  },
-  {
     "company": "Cigna",
     "title": "Healthcare Analytics Summer Intern - Morris Plains, NJ - Start Date: May 24, 2027",
     "source": "Workday:Cigna",
@@ -2998,5 +2992,11 @@
     "title": "Rev Ops Launch Intern (Summer 2027)",
     "source": "Workday:CrowdStrike",
     "timestamp": "2026-12-15T19:45:14.794148+00:00"
+  },
+  {
+    "company": "Lucid Motors",
+    "title": "Intern, IT Applications Engineering, Summer 2027",
+    "source": "Greenhouse:Lucid Motors",
+    "timestamp": "2026-12-16T01:10:14.702775+00:00"
   }
 ]
