@@ -1,11 +1,5 @@
 [
   {
-    "company": "Bristol-Myers Squibb",
-    "title": "Commercialization Intern (Summer 2027)",
-    "source": "Workday:Bristol-Myers Squibb",
-    "timestamp": "2026-10-16T19:30:19.500969+00:00"
-  },
-  {
     "company": "Together AI",
     "title": "Research Engineer Intern, Frontier Speculative Decoding (Summer 2027)",
     "source": "Greenhouse:Together AI",
@@ -2998,5 +2992,11 @@
     "title": "Intern, Employee Experience",
     "source": "Greenhouse:Planet Labs",
     "timestamp": "2026-12-17T17:30:26.934315+00:00"
+  },
+  {
+    "company": "Planet Labs",
+    "title": "Intern, Talent Management & Career Growth",
+    "source": "Greenhouse:Planet Labs",
+    "timestamp": "2026-12-17T17:55:13.168933+00:00"
   }
 ]
