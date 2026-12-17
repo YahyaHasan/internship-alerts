@@ -1,11 +1,5 @@
 [
   {
-    "company": "KLA",
-    "title": "Optical Engineering Intern",
-    "source": "Workday:KLA",
-    "timestamp": "2026-10-16T15:30:19.566786+00:00"
-  },
-  {
     "company": "Micron",
     "title": "Intern - Memory Design Engineer, HBM",
     "source": "Workday:Micron",
@@ -2998,5 +2992,11 @@
     "title": "2027 Internship, Summer - Data Analytics & CRM",
     "source": "SmartRecruiters:Red Bull",
     "timestamp": "2026-12-16T21:20:15.870765+00:00"
+  },
+  {
+    "company": "Adobe",
+    "title": "2027 Intern - Design Research",
+    "source": "Workday:Adobe",
+    "timestamp": "2026-12-17T12:15:22.706739+00:00"
   }
 ]
