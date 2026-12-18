@@ -1,12 +1,6 @@
 [
   {
     "company": "Adobe",
-    "title": "2027 Intern - Data, AI & Innovation",
-    "source": "Workday:Adobe",
-    "timestamp": "2026-10-19T16:50:17.212989+00:00"
-  },
-  {
-    "company": "Adobe",
     "title": "2027 Intern - AI & Architecture",
     "source": "Workday:Adobe",
     "timestamp": "2026-10-19T17:10:18.555214+00:00"
@@ -2998,5 +2992,11 @@
     "title": "[2027] Analytics Data Product Intern",
     "source": "Greenhouse:Roblox",
     "timestamp": "2026-12-18T00:25:14.172329+00:00"
+  },
+  {
+    "company": "Pika",
+    "title": "Growth Analytics Intern, Applied AI",
+    "source": "Ashby:Pika",
+    "timestamp": "2026-12-18T01:35:21.125528+00:00"
   }
 ]
