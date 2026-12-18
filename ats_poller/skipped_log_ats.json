@@ -1,12 +1,6 @@
 [
   {
     "company": "Micron",
-    "title": "Intern - SSD Firmware",
-    "source": "Workday:Micron",
-    "timestamp": "2026-10-20T19:05:14.509681+00:00"
-  },
-  {
-    "company": "Micron",
     "title": "Intern - Semiconductor Global Category Supplier Management",
     "source": "Workday:Micron",
     "timestamp": "2026-10-20T19:15:16.947814+00:00"
@@ -2998,5 +2992,11 @@
     "title": "AI-First Product Manager Intern",
     "source": "Greenhouse:Eulerity",
     "timestamp": "2026-12-18T20:00:31.586441+00:00"
+  },
+  {
+    "company": "Eulerity",
+    "title": "Forward Deployed Engineer Intern",
+    "source": "Greenhouse:Eulerity",
+    "timestamp": "2026-12-18T20:05:19.093693+00:00"
   }
 ]
