@@ -1,11 +1,5 @@
 [
   {
-    "company": "Nvidia",
-    "title": "Order Management Intern - Summer 2027",
-    "source": "Workday:Nvidia",
-    "timestamp": "2026-10-20T18:05:14.587928+00:00"
-  },
-  {
     "company": "Micron",
     "title": "Intern - SSD Firmware",
     "source": "Workday:Micron",
@@ -2998,5 +2992,11 @@
     "title": "Summer 2027 Intern - Signal Processing Engineer ",
     "source": "SmartRecruiters:Western Digital",
     "timestamp": "2026-12-18T18:15:21.521146+00:00"
+  },
+  {
+    "company": "Planet Labs",
+    "title": "Intern, RF Engineer",
+    "source": "Greenhouse:Planet Labs",
+    "timestamp": "2026-12-18T19:25:19.674943+00:00"
   }
 ]
