@@ -1,11 +1,5 @@
 [
   {
-    "company": "GE Vernova",
-    "title": "GE Vernova - Gas Power Field Engineering Intern - Summer 2027",
-    "source": "Workday:GE Vernova",
-    "timestamp": "2026-10-19T18:40:18.533833+00:00"
-  },
-  {
     "company": "Four Hands",
     "title": "CGI Artist Intern",
     "source": "Greenhouse:Four Hands",
@@ -2998,5 +2992,11 @@
     "title": "2027 Intern - User Researcher",
     "source": "Workday:Adobe",
     "timestamp": "2026-12-18T04:30:24.112132+00:00"
+  },
+  {
+    "company": "Duke Energy",
+    "title": "2027 Internship \u2013 Craft \u2013 Regulated and Renewable Energy Generation",
+    "source": "Workday:Duke Energy",
+    "timestamp": "2026-12-18T13:35:17.013206+00:00"
   }
 ]
