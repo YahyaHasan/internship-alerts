@@ -1,11 +1,5 @@
 [
   {
-    "company": "Adobe",
-    "title": "2027 Intern - AI & Architecture",
-    "source": "Workday:Adobe",
-    "timestamp": "2026-10-19T17:10:18.555214+00:00"
-  },
-  {
     "company": "GE Vernova",
     "title": "GE Vernova - Gas Power Field Engineering Intern - Summer 2027",
     "source": "Workday:GE Vernova",
@@ -2998,5 +2992,11 @@
     "title": "Growth Analytics Intern, Applied AI",
     "source": "Ashby:Pika",
     "timestamp": "2026-12-18T01:35:21.125528+00:00"
+  },
+  {
+    "company": "Adobe",
+    "title": "2027 Intern - User Researcher",
+    "source": "Workday:Adobe",
+    "timestamp": "2026-12-18T04:30:24.112132+00:00"
   }
 ]
