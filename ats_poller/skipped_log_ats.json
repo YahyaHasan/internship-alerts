@@ -1,11 +1,5 @@
 [
   {
-    "company": "GE Vernova",
-    "title": "GE Vernova Nuclear - Field Services Internship Spring 2027",
-    "source": "Workday:GE Vernova",
-    "timestamp": "2026-10-20T16:00:22.125990+00:00"
-  },
-  {
     "company": "Rockwell Automation",
     "title": "Intern - Embedded Controls Engineering",
     "source": "Workday:Rockwell Automation",
@@ -2998,5 +2992,11 @@
     "title": "AME Intern - Powertrain",
     "source": "Greenhouse:Lucid Motors",
     "timestamp": "2026-12-18T16:45:21.470765+00:00"
+  },
+  {
+    "company": "Lucid Motors",
+    "title": "AME Intern - Tech Developmnent",
+    "source": "Greenhouse:Lucid Motors",
+    "timestamp": "2026-12-18T17:45:21.532126+00:00"
   }
 ]
