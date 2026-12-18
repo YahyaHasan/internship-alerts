@@ -1,11 +1,5 @@
 [
   {
-    "company": "Cigna",
-    "title": "Business Analytics Intern",
-    "source": "Workday:Cigna",
-    "timestamp": "2026-10-20T13:20:15.947403+00:00"
-  },
-  {
     "company": "GE Vernova",
     "title": "GE Vernova Nuclear - Field Services Internship Spring 2027",
     "source": "Workday:GE Vernova",
@@ -2998,5 +2992,11 @@
     "title": "Staked Engineering Intern",
     "source": "Workday:Becton Dickinson",
     "timestamp": "2026-12-18T15:45:22.938815+00:00"
+  },
+  {
+    "company": "Lucid Motors",
+    "title": "AME Intern - Powertrain",
+    "source": "Greenhouse:Lucid Motors",
+    "timestamp": "2026-12-18T16:45:21.470765+00:00"
   }
 ]
