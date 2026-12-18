@@ -1,18 +1,6 @@
 [
   {
     "company": "Four Hands",
-    "title": "CGI Artist Intern",
-    "source": "Greenhouse:Four Hands",
-    "timestamp": "2026-10-19T20:40:17.899501+00:00"
-  },
-  {
-    "company": "Four Hands",
-    "title": "Demand Planning Intern",
-    "source": "Greenhouse:Four Hands",
-    "timestamp": "2026-10-19T20:50:16.567271+00:00"
-  },
-  {
-    "company": "Four Hands",
     "title": "Key Account Product Development Intern",
     "source": "Greenhouse:Four Hands",
     "timestamp": "2026-10-19T20:50:16.567271+00:00"
@@ -2998,5 +2986,17 @@
     "title": "2027 Internship \u2013 Craft \u2013 Regulated and Renewable Energy Generation",
     "source": "Workday:Duke Energy",
     "timestamp": "2026-12-18T13:35:17.013206+00:00"
+  },
+  {
+    "company": "Intel",
+    "title": "Graduate Technical Intern - Foundry Construction Engineering",
+    "source": "Workday:Intel",
+    "timestamp": "2026-12-18T14:15:24.878156+00:00"
+  },
+  {
+    "company": "Cadence",
+    "title": "Intern-Product Engineering",
+    "source": "Workday:Cadence",
+    "timestamp": "2026-12-18T14:15:24.878156+00:00"
   }
 ]
