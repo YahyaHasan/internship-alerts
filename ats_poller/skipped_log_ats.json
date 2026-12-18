@@ -1,11 +1,5 @@
 [
   {
-    "company": "S&P Global",
-    "title": "Ratings Analytical Intern",
-    "source": "Workday:S&P Global",
-    "timestamp": "2026-10-20T17:30:21.869441+00:00"
-  },
-  {
     "company": "Nvidia",
     "title": "Order Management Intern - Summer 2027",
     "source": "Workday:Nvidia",
@@ -2998,5 +2992,11 @@
     "title": "AME Intern - Vehicle ExT ",
     "source": "Greenhouse:Lucid Motors",
     "timestamp": "2026-12-18T18:00:33.823442+00:00"
+  },
+  {
+    "company": "Western Digital",
+    "title": "Summer 2027 Intern - Signal Processing Engineer ",
+    "source": "SmartRecruiters:Western Digital",
+    "timestamp": "2026-12-18T18:15:21.521146+00:00"
   }
 ]
