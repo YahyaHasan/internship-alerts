@@ -1,11 +1,5 @@
 [
   {
-    "company": "Micron",
-    "title": "Intern - Semiconductor Global Category Supplier Management",
-    "source": "Workday:Micron",
-    "timestamp": "2026-10-20T19:15:16.947814+00:00"
-  },
-  {
     "company": "Adobe",
     "title": "2027 Intern - Security Engineer",
     "source": "Workday:Adobe",
@@ -2998,5 +2992,11 @@
     "title": "Forward Deployed Engineer Intern",
     "source": "Greenhouse:Eulerity",
     "timestamp": "2026-12-18T20:05:19.093693+00:00"
+  },
+  {
+    "company": "CrowdStrike",
+    "title": "Customer Success Intern - TAM - Summer 2027 (Remote, CAN)",
+    "source": "Workday:CrowdStrike",
+    "timestamp": "2026-12-18T21:05:18.482693+00:00"
   }
 ]
