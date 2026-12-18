@@ -1,11 +1,5 @@
 [
   {
-    "company": "Adobe",
-    "title": "2027 Intern - Security Engineer",
-    "source": "Workday:Adobe",
-    "timestamp": "2026-10-20T19:20:17.878145+00:00"
-  },
-  {
     "company": "Motorola Solutions",
     "title": "Presale Systems Engineer - Summer 2027 Internship",
     "source": "Workday:Motorola Solutions",
@@ -2998,5 +2992,11 @@
     "title": "Customer Success Intern - TAM - Summer 2027 (Remote, CAN)",
     "source": "Workday:CrowdStrike",
     "timestamp": "2026-12-18T21:05:18.482693+00:00"
+  },
+  {
+    "company": "OpusClip",
+    "title": "Product Manager Intern",
+    "source": "Ashby:OpusClip",
+    "timestamp": "2026-12-18T22:50:21.156411+00:00"
   }
 ]
