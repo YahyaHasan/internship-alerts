@@ -1,11 +1,5 @@
 [
   {
-    "company": "Motorola Solutions",
-    "title": "Presale Systems Engineer - Summer 2027 Internship",
-    "source": "Workday:Motorola Solutions",
-    "timestamp": "2026-10-20T20:20:16.470168+00:00"
-  },
-  {
     "company": "Rockwell Automation",
     "title": "Development Technician Student Intern",
     "source": "Workday:Rockwell Automation",
@@ -2998,5 +2992,11 @@
     "title": "Product Manager Intern",
     "source": "Ashby:OpusClip",
     "timestamp": "2026-12-18T22:50:21.156411+00:00"
+  },
+  {
+    "company": "CrowdStrike",
+    "title": "Privacy Launch Intern (Summer 2027)",
+    "source": "Workday:CrowdStrike",
+    "timestamp": "2026-12-18T23:15:19.342164+00:00"
   }
 ]
