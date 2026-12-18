@@ -1,17 +1,5 @@
 [
   {
-    "company": "Four Hands",
-    "title": "Key Account Product Development Intern",
-    "source": "Greenhouse:Four Hands",
-    "timestamp": "2026-10-19T20:50:16.567271+00:00"
-  },
-  {
-    "company": "Rocket Lab",
-    "title": "Ground Systems Engineering Intern Summer 2027",
-    "source": "Greenhouse:Rocket Lab",
-    "timestamp": "2026-10-19T23:55:13.754415+00:00"
-  },
-  {
     "company": "HPE",
     "title": "ASIC Intern",
     "source": "Workday:HPE",
@@ -2998,5 +2986,17 @@
     "title": "Intern-Product Engineering",
     "source": "Workday:Cadence",
     "timestamp": "2026-12-18T14:15:24.878156+00:00"
+  },
+  {
+    "company": "State Street",
+    "title": "Project Manager - Summer Internship-CRD",
+    "source": "Workday:State Street",
+    "timestamp": "2026-12-18T15:40:19.342862+00:00"
+  },
+  {
+    "company": "State Street",
+    "title": "State Street Product Team - Data Intelligence - Summer Internship 2027",
+    "source": "Workday:State Street",
+    "timestamp": "2026-12-18T15:40:19.342862+00:00"
   }
 ]
