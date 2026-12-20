@@ -1,23 +1,5 @@
 [
   {
-    "company": "Nvidia",
-    "title": "Applied Research Intern, Integrated Sensing and Communications (ISAC)-NVIDIA Aerial - Summer 2027",
-    "source": "Workday:Nvidia",
-    "timestamp": "2026-10-21T06:05:14.527476+00:00"
-  },
-  {
-    "company": "Duke Energy",
-    "title": "Nuclear Cybersecurity 2027 Summer Internship",
-    "source": "Workday:Duke Energy",
-    "timestamp": "2026-10-21T13:40:17.163347+00:00"
-  },
-  {
-    "company": "Duke Energy",
-    "title": "Waster & Groundwater Programs Summer Engineering Internship 2027",
-    "source": "Workday:Duke Energy",
-    "timestamp": "2026-10-21T13:55:13.863994+00:00"
-  },
-  {
     "company": "Micron",
     "title": "Intern - SMS Pathfinding Engineering",
     "source": "Workday:Micron",
@@ -2998,5 +2980,23 @@
     "title": "Intern, Real World Data Analytics",
     "source": "Workday:Biogen",
     "timestamp": "2026-12-19T01:40:18.995859+00:00"
+  },
+  {
+    "company": "Bristol-Myers Squibb",
+    "title": "RNA Biology Intern",
+    "source": "Workday:Bristol-Myers Squibb",
+    "timestamp": "2026-12-20T04:50:21.015116+00:00"
+  },
+  {
+    "company": "Bristol-Myers Squibb",
+    "title": "Summer Intern \u2013 Scientific Data Platforms (Oncology Omics)",
+    "source": "Workday:Bristol-Myers Squibb",
+    "timestamp": "2026-12-20T04:50:21.015116+00:00"
+  },
+  {
+    "company": "Bristol-Myers Squibb",
+    "title": "Immunology Intern \u2013 Single-Cell & Bulk Transcriptomics in Autoimmune Disease",
+    "source": "Workday:Bristol-Myers Squibb",
+    "timestamp": "2026-12-20T04:50:21.015116+00:00"
   }
 ]
