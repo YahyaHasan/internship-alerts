@@ -1,11 +1,5 @@
 [
   {
-    "company": "GE Vernova",
-    "title": "GE VERNOVA - CORES AND CASTINGS - FALL INTERN",
-    "source": "Workday:GE Vernova",
-    "timestamp": "2026-10-21T17:25:16.756122+00:00"
-  },
-  {
     "company": "Micron",
     "title": "Intern \u2013 AMHS Equipment Engineer ID1",
     "source": "Workday:Micron",
@@ -2998,5 +2992,11 @@
     "title": "Biochemistry Intern",
     "source": "SmartRecruiters:Eurofins",
     "timestamp": "2026-12-21T20:50:21.245606+00:00"
+  },
+  {
+    "company": "Lucid Motors",
+    "title": "AME Intern - Logistics Engineering",
+    "source": "Greenhouse:Lucid Motors",
+    "timestamp": "2026-12-21T22:40:19.856686+00:00"
   }
 ]
