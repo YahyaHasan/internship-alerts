@@ -1,12 +1,6 @@
 [
   {
     "company": "Micron",
-    "title": "Intern - SMS Pathfinding Engineering",
-    "source": "Workday:Micron",
-    "timestamp": "2026-10-21T17:00:21.890599+00:00"
-  },
-  {
-    "company": "Micron",
     "title": "Intern - RDA Application Engineer",
     "source": "Workday:Micron",
     "timestamp": "2026-10-21T17:25:16.756122+00:00"
@@ -2998,5 +2992,11 @@
     "title": "Immunology Intern \u2013 Single-Cell & Bulk Transcriptomics in Autoimmune Disease",
     "source": "Workday:Bristol-Myers Squibb",
     "timestamp": "2026-12-20T04:50:21.015116+00:00"
+  },
+  {
+    "company": "General Motors",
+    "title": "2027 Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
+    "source": "Workday:General Motors",
+    "timestamp": "2026-12-21T16:40:20.216714+00:00"
   }
 ]
