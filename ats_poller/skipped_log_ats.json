@@ -1,12 +1,6 @@
 [
   {
     "company": "Sezzle",
-    "title": "Graphic Design Intern",
-    "source": "Greenhouse:Sezzle",
-    "timestamp": "2026-10-21T20:50:16.896912+00:00"
-  },
-  {
-    "company": "Sezzle",
     "title": "Fraud & Disputes Intern",
     "source": "Greenhouse:Sezzle",
     "timestamp": "2026-10-21T22:00:24.242683+00:00"
@@ -2998,5 +2992,11 @@
     "title": "Intern - System Engineer, HBM",
     "source": "Workday:Micron",
     "timestamp": "2026-12-22T18:35:20.327844+00:00"
+  },
+  {
+    "company": "Western Digital",
+    "title": "Summer 2027 Internship - Information Technology ",
+    "source": "SmartRecruiters:Western Digital",
+    "timestamp": "2026-12-22T22:05:42.219177+00:00"
   }
 ]
