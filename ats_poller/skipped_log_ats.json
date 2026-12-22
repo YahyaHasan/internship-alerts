@@ -1,11 +1,5 @@
 [
   {
-    "company": "KLA",
-    "title": "Analytical Chemist Intern",
-    "source": "Workday:KLA",
-    "timestamp": "2026-10-21T18:35:13.539456+00:00"
-  },
-  {
     "company": "Sezzle",
     "title": "Graphic Design Intern",
     "source": "Greenhouse:Sezzle",
@@ -2998,5 +2992,11 @@
     "title": "Research Intern",
     "source": "Ashby:Astera",
     "timestamp": "2026-12-22T18:00:28.931183+00:00"
+  },
+  {
+    "company": "Micron",
+    "title": "Intern - System Engineer, HBM",
+    "source": "Workday:Micron",
+    "timestamp": "2026-12-22T18:35:20.327844+00:00"
   }
 ]
