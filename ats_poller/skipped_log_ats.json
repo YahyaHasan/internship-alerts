@@ -1,12 +1,6 @@
 [
   {
     "company": "Sezzle",
-    "title": "Talent Acquisition Intern",
-    "source": "Greenhouse:Sezzle",
-    "timestamp": "2026-10-21T22:35:15.353170+00:00"
-  },
-  {
-    "company": "Sezzle",
     "title": "Payroll, Compensation & Benefits Intern",
     "source": "Greenhouse:Sezzle",
     "timestamp": "2026-10-21T22:40:14.919319+00:00"
@@ -2998,5 +2992,11 @@
     "title": "Applied Scientist (Internship), EMEA",
     "source": "Ashby:Mistral AI",
     "timestamp": "2026-12-23T21:25:20.214303+00:00"
+  },
+  {
+    "company": "Abridge",
+    "title": "Research Scientist Intern",
+    "source": "Ashby:Abridge",
+    "timestamp": "2026-12-23T23:30:26.539051+00:00"
   }
 ]
