@@ -1,11 +1,5 @@
 [
   {
-    "company": "Sezzle",
-    "title": "Payroll, Compensation & Benefits Intern",
-    "source": "Greenhouse:Sezzle",
-    "timestamp": "2026-10-21T22:40:14.919319+00:00"
-  },
-  {
     "company": "Micron",
     "title": "Intern - Surface Lab",
     "source": "Workday:Micron",
@@ -2998,5 +2992,11 @@
     "title": "Research Scientist Intern",
     "source": "Ashby:Abridge",
     "timestamp": "2026-12-23T23:30:26.539051+00:00"
+  },
+  {
+    "company": "Becton Dickinson",
+    "title": "Global Technician - Intern",
+    "source": "Workday:Becton Dickinson",
+    "timestamp": "2026-12-24T14:05:40.271324+00:00"
   }
 ]
