@@ -1,11 +1,5 @@
 [
   {
-    "company": "Micron",
-    "title": "Intern - Surface Lab",
-    "source": "Workday:Micron",
-    "timestamp": "2026-10-21T22:55:14.681716+00:00"
-  },
-  {
     "company": "Applied Materials",
     "title": "Internship Program Manager - B4",
     "source": "Workday:Applied Materials",
@@ -2998,5 +2992,11 @@
     "title": "Global Technician - Intern",
     "source": "Workday:Becton Dickinson",
     "timestamp": "2026-12-24T14:05:40.271324+00:00"
+  },
+  {
+    "company": "S&P Global",
+    "title": "Summer Intern - Quantitative Modeling",
+    "source": "Workday:S&P Global",
+    "timestamp": "2026-12-26T05:55:18.118390+00:00"
   }
 ]
