@@ -1,17 +1,5 @@
 [
   {
-    "company": "Becton Dickinson",
-    "title": "Controls Tech Intern",
-    "source": "Workday:Becton Dickinson",
-    "timestamp": "2026-10-22T20:30:20.604244+00:00"
-  },
-  {
-    "company": "Micron",
-    "title": "Intern \u2013 Business Process Analyst",
-    "source": "Workday:Micron",
-    "timestamp": "2026-10-23T00:15:17.391087+00:00"
-  },
-  {
     "company": "KLA",
     "title": "Product Development Engineering Intern",
     "source": "Workday:KLA",
@@ -2998,5 +2986,17 @@
     "title": "Plumbing Engineering Summer Intern",
     "source": "Greenhouse:Syska Hennessy Group",
     "timestamp": "2026-12-29T17:50:22.391964+00:00"
+  },
+  {
+    "company": "Samsung",
+    "title": "Business Innovation Intern",
+    "source": "Workday:Samsung",
+    "timestamp": "2026-12-30T14:55:33.659295+00:00"
+  },
+  {
+    "company": "Samsung",
+    "title": "Logistics Analyst \u2013 Transportation Innovation Intern",
+    "source": "Workday:Samsung",
+    "timestamp": "2026-12-30T14:55:33.659295+00:00"
   }
 ]
