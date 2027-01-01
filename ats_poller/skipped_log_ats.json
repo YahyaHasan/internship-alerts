@@ -1,35 +1,5 @@
 [
   {
-    "company": "KLA",
-    "title": "Chemistry R&D Intern",
-    "source": "Workday:KLA",
-    "timestamp": "2026-10-23T18:55:15.695307+00:00"
-  },
-  {
-    "company": "Becton Dickinson",
-    "title": "Global Technician - Intern",
-    "source": "Workday:Becton Dickinson",
-    "timestamp": "2026-10-23T19:50:20.020648+00:00"
-  },
-  {
-    "company": "AES",
-    "title": "Generation Support Engineer Intern (Summer 2027)",
-    "source": "Workday:AES",
-    "timestamp": "2026-10-23T20:10:15.292732+00:00"
-  },
-  {
-    "company": "HPE",
-    "title": "Cybersecurity Engineering Intern",
-    "source": "Workday:HPE",
-    "timestamp": "2026-10-23T21:05:14.347019+00:00"
-  },
-  {
-    "company": "Sezzle",
-    "title": "Product Design Intern",
-    "source": "Greenhouse:Sezzle",
-    "timestamp": "2026-10-26T03:25:14.253879+00:00"
-  },
-  {
     "company": "State Street",
     "title": "State Street - Markets Rising Senior Summer Internship 2027",
     "source": "Workday:State Street",
@@ -2998,5 +2968,35 @@
     "title": "Software Consultant- Summer 2027 Intern",
     "source": "Workday:Illinois Tool Works",
     "timestamp": "2027-01-01T16:20:15.525447+00:00"
+  },
+  {
+    "company": "Truist Financial",
+    "title": "2028 Equity Research Summer Analyst (Internship)",
+    "source": "Workday:Truist Financial",
+    "timestamp": "2027-01-01T19:55:13.061610+00:00"
+  },
+  {
+    "company": "Truist Financial",
+    "title": "2028 Derivatives Solutions Summer Analyst (Internship)",
+    "source": "Workday:Truist Financial",
+    "timestamp": "2027-01-01T19:55:13.061610+00:00"
+  },
+  {
+    "company": "Truist Financial",
+    "title": "2028 Securitized Products Summer Analyst (Internship)",
+    "source": "Workday:Truist Financial",
+    "timestamp": "2027-01-01T19:55:13.061610+00:00"
+  },
+  {
+    "company": "Truist Financial",
+    "title": "2028 FX Solutions Group Summer Analyst (Internship)",
+    "source": "Workday:Truist Financial",
+    "timestamp": "2027-01-01T19:55:13.061610+00:00"
+  },
+  {
+    "company": "Truist Financial",
+    "title": "2028 Equity Capital Markets Summer Analyst (Internship)",
+    "source": "Workday:Truist Financial",
+    "timestamp": "2027-01-01T19:55:13.061610+00:00"
   }
 ]
