@@ -1,17 +1,5 @@
 [
   {
-    "company": "KLA",
-    "title": "Product Development Engineer Intern",
-    "source": "Workday:KLA",
-    "timestamp": "2026-10-23T16:15:16.948318+00:00"
-  },
-  {
-    "company": "KLA",
-    "title": "Product Development Engineering Intern",
-    "source": "Workday:KLA",
-    "timestamp": "2026-10-23T16:25:17.407430+00:00"
-  },
-  {
     "company": "Merck",
     "title": "2027 Future Talent Program - Data, AI, and Genome Sciences - Intern",
     "source": "Workday:Merck",
@@ -2998,5 +2986,17 @@
     "title": "Information Systems Intern Summer 2027",
     "source": "Greenhouse:Rocket Lab",
     "timestamp": "2026-12-30T19:00:28.670188+00:00"
+  },
+  {
+    "company": "GE Vernova",
+    "title": "GE Vernova Steam Service Engineering Internship - Summer 2027",
+    "source": "Workday:GE Vernova",
+    "timestamp": "2027-01-01T06:10:30.103937+00:00"
+  },
+  {
+    "company": "GE Vernova",
+    "title": "Field Engineering Intern 2027-2",
+    "source": "Workday:GE Vernova",
+    "timestamp": "2027-01-01T06:10:30.103937+00:00"
   }
 ]
