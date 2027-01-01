@@ -1,11 +1,5 @@
 [
   {
-    "company": "Merck",
-    "title": "2027 Future Talent Program - Data, AI, and Genome Sciences - Intern",
-    "source": "Workday:Merck",
-    "timestamp": "2026-10-23T18:10:15.873958+00:00"
-  },
-  {
     "company": "KLA",
     "title": "Chemistry R&D Intern",
     "source": "Workday:KLA",
@@ -2998,5 +2992,11 @@
     "title": "Field Engineering Intern 2027-2",
     "source": "Workday:GE Vernova",
     "timestamp": "2027-01-01T06:10:30.103937+00:00"
+  },
+  {
+    "company": "Illinois Tool Works",
+    "title": "Software Consultant- Summer 2027 Intern",
+    "source": "Workday:Illinois Tool Works",
+    "timestamp": "2027-01-01T16:20:15.525447+00:00"
   }
 ]
